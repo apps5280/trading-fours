@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading Fours — Support</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #5c5c5e;
+    --rule: #e5e5e7;
+    --accent: #5e3eff;
+    --card: #f6f6f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121214;
+      --fg: #f2f2f4;
+      --muted: #9c9ca0;
+      --rule: #2a2a2e;
+      --accent: #a78cff;
+      --card: #1c1c1f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 4px;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 32px 0 8px;
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 18px 0 4px;
+  }
+  p {
+    margin: 0 0 12px;
+  }
+  .eyebrow {
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 24px;
+  }
+  hr {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 32px 0;
+  }
+  a { color: var(--accent); }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  .card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 32px 0;
+  }
+  .card h2 { margin-top: 0; }
+  .contact-button {
+    display: inline-block;
+    background: var(--accent);
+    color: white !important;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 4px;
+  }
+  footer {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 48px;
+  }
+</style>
+</head>
+<body>
+<main>
+
+<p class="eyebrow">Trading Fours</p>
+<h1>Support</h1>
+<p>Trading Fours is a rhythm game where you listen to a 1-bar drum pattern and tap it back. If something isn't working the way you'd expect — or you just want to ask a question — this page has the most common answers and a contact link below.</p>
+
+<hr>
+
+<h2>Common questions</h2>
+
+<h3>The audio sounds delayed or off-beat.</h3>
+<p>Use wired headphones if you can — phone speakers blur subtle timing, and Bluetooth audio adds variable latency. For Bluetooth output, open the in-app <strong>Settings → Audio Latency</strong> slider and nudge it until your tap and the audio onset line up.</p>
+
+<h3>Game Center says I'm not signed in.</h3>
+<p>Open <strong>Settings → Game Center</strong> in iOS (not in the app) and sign in to your Apple ID's Game Center. Trading Fours uses Game Center for leaderboards and achievements — neither is required to play, but if you want your scores to count online, you need to be signed in.</p>
+
+<h3>I bought a pack but it's still locked.</h3>
+<p>Open the in-app <strong>Settings → Genre Packs</strong> and tap <strong>Restore Purchases</strong>. This re-checks your Apple ID for any purchases you've made — including from a previous device, a redownload after deletion, or a Family Sharing share.</p>
+
+<h3>My progress disappeared after I reinstalled.</h3>
+<p>Trading Fours saves your progress locally on your device. We don't sync to iCloud (yet), so deleting and reinstalling the app — or switching to a new phone without a full backup — clears your campaign progress and Sandbox saves. Game Center leaderboard scores survive because Apple holds those.</p>
+
+<h3>The levels are too hard.</h3>
+<p>Open the in-app <strong>Settings → Difficulty</strong> and pick <strong>Beginner</strong> — the BPM scales down across the whole game. You can also use the handicap dials mid-round: tap the <strong>BPM</strong>, <strong>RESIDUAL</strong>, or any drum-row mute button to make the round easier in exchange for a lower score multiplier.</p>
+
+<h3>The grid count looks wrong on Jazz / Blues.</h3>
+<p>That's not a bug — those genres use a 12-cell triplet grid (one beat = three cells) instead of the 16-cell straight grid the other packs use. Swing eighth notes don't fit on a 16-cell grid; the triplet layout is the genre's native shape. The count under each cell reads "1 & a 2 & a..." across the bar.</p>
+
+<h3>I have an idea or a bug report.</h3>
+<p>Email it. Bug reports especially are welcome — include your iPhone model and iOS version if you can. Reproducible steps help most.</p>
+
+<hr>
+
+<div class="card">
+<h2>Still need help?</h2>
+<p>Email <a href="mailto:apps5280@gmail.com">apps5280@gmail.com</a> and I'll respond as soon as I can. Trading Fours is a small operation — please be patient on weekends.</p>
+<p><a class="contact-button" href="mailto:apps5280@gmail.com">Email Support</a></p>
+</div>
+
+<hr>
+
+<h2>Privacy</h2>
+<p>Trading Fours collects no personal data. The <a href="privacy.html">Privacy Policy</a> covers exactly what does and doesn't happen with your information.</p>
+
+<footer>
+<p>&copy; Trading Fours.</p>
+</footer>
+
+</main>
+</body>
+</html>
