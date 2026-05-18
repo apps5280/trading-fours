@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading Fours — Hear it. Play it back.</title>
+<meta name="description" content="Trading Fours is a rhythm puzzler for iOS: hear a 1-bar drum pattern, then tap it back. Nine genre campaigns from boom bap to jazz, each 20 levels.">
+<style>
+  :root {
+    --bg: #0b0b10;
+    --fg: #f2f2f4;
+    --muted: #9c9ca0;
+    --rule: #2a2a2e;
+    --accent: #a78cff;
+    --accent-soft: rgba(167, 140, 255, 0.10);
+    --card: #15151a;
+    --amber: #ffd43b;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+
+  /* --- Hero ---------------------------------------------------- */
+  .hero {
+    text-align: center;
+    padding: 48px 12px 56px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .eyebrow {
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+  }
+  .hero h1 {
+    font-size: 56px;
+    font-weight: 800;
+    margin: 0 0 8px;
+    letter-spacing: -0.03em;
+    background: linear-gradient(135deg, #ffffff 0%, #a78cff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero .tagline {
+    font-size: 22px;
+    color: var(--muted);
+    margin: 0 0 24px;
+    font-weight: 500;
+  }
+  .hero .blurb {
+    max-width: 540px;
+    margin: 0 auto 28px;
+    color: var(--fg);
+    opacity: 0.85;
+  }
+  .cta {
+    display: inline-block;
+    background: var(--accent);
+    color: white !important;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+    transition: transform 0.15s ease;
+  }
+  .cta:hover { transform: translateY(-1px); }
+  .cta-note {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 12px;
+  }
+
+  /* --- Section --------------------------------------------------- */
+  section {
+    padding: 56px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  section:last-of-type { border-bottom: none; }
+  h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 20px;
+    letter-spacing: -0.02em;
+  }
+  h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 6px;
+  }
+  p { margin: 0 0 12px; }
+
+  /* --- Genre / Mode grids --------------------------------------- */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 8px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .card .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 8px;
+    vertical-align: middle;
+  }
+  .card .name {
+    font-weight: 600;
+    font-size: 15px;
+    margin: 0 0 4px;
+  }
+  .card .blurb {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+  }
+  .pill {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-left: 6px;
+    vertical-align: middle;
+    letter-spacing: 0.04em;
+  }
+
+  /* --- Feature list --------------------------------------------- */
+  .features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .features li {
+    padding-left: 28px;
+    position: relative;
+  }
+  .features li::before {
+    content: "•";
+    position: absolute;
+    left: 8px;
+    color: var(--accent);
+    font-size: 22px;
+    line-height: 1;
+    top: 2px;
+  }
+  .features li strong { display: block; margin-bottom: 2px; }
+  .features li span { color: var(--muted); font-size: 14px; }
+
+  /* --- Footer --------------------------------------------------- */
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  footer a { color: var(--muted); margin: 0 8px; }
+  footer a:hover { color: var(--fg); }
+</style>
+</head>
+<body>
+<main>
+
+  <!-- Hero -->
+  <div class="hero">
+    <p class="eyebrow">Trading Fours</p>
+    <h1>Hear it. Play it back.</h1>
+    <p class="tagline">A rhythm puzzler for iOS.</p>
+    <p class="blurb">A 1-bar drum pattern loops twice. Tap the cells that match what you heard. Nine genre campaigns build from beginner kick-and-snare to busy multi-drum grooves. Score is based on accuracy, timing, and how much help you used.</p>
+    <a class="cta" href="#" aria-disabled="true">Coming Soon to the App Store</a>
+    <p class="cta-note">Free with optional pack purchases. Headphones recommended.</p>
+  </div>
+
+  <!-- Genres -->
+  <section>
+    <h2>Nine genre campaigns</h2>
+    <p style="color: var(--muted); margin-bottom: 24px;">Each pack is 20 hand-tuned levels with its own kit, tempo arc, and rhythmic vocabulary. Four ship free; the rest unlock as one-time purchases.</p>
+
+    <div class="grid">
+      <div class="card"><div class="name"><span class="dot" style="background:#ffd43b"></span>Boom Bap</div><p class="blurb">Dusty, head-nodding, classic</p></div>
+      <div class="card"><div class="name"><span class="dot" style="background:#5ca85c"></span>House</div><p class="blurb">Driving kick on every beat</p></div>
+      <div class="card"><div class="name"><span class="dot" style="background:#ff8c33"></span>Latin</div><p class="blurb">Cowbell, rim, syncopated</p></div>
+      <div class="card"><div class="name"><span class="dot" style="background:#8c5cff"></span>Funk</div><p class="blurb">Tight, ghost-note-heavy</p></div>
+      <div class="card"><div class="name"><span class="dot" style="background:#4dcccc"></span>Breakbeat <span class="pill">IAP</span></div><p class="blurb">Chopped Amen-style</p></div>
+      <div class="card"><div class="name"><span class="dot" style="background:#ff6b6b"></span>Soul <span class="pill">IAP</span></div><p class="blurb">Warm, understated, musical</p></div>
+      <div class="card"><div class="name"><span class="dot" style="background:#80cc66"></span>Reggae <span class="pill">IAP</span></div><p class="blurb">One-drop, laid back</p></div>
+      <div class="card"><div class="name"><span class="dot" style="background:#d98cff"></span>Jazz <span class="pill">IAP</span></div><p class="blurb">Ride patterns, brushed feel</p></div>
+      <div class="card"><div class="name"><span class="dot" style="background:#3366bf"></span>Blues <span class="pill">IAP</span></div><p class="blurb">12-bar shuffle, dirty pocket</p></div>
+    </div>
+  </section>
+
+  <!-- Modes -->
+  <section>
+    <h2>Four ways to play</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Campaign</h3>
+        <p class="blurb">20 levels per genre. Advance with a single star; come back to chase 3-star sweeps with fewer handicaps.</p>
+      </div>
+      <div class="card">
+        <h3>Endless</h3>
+        <p class="blurb">Patterns continue with rising BPM. One miss ends the run. Per-campaign leaderboards.</p>
+      </div>
+      <div class="card">
+        <h3>Daily</h3>
+        <p class="blurb">A fresh pattern every day. Best score banks; replays only ratchet upward.</p>
+      </div>
+      <div class="card">
+        <h3>Sandbox</h3>
+        <p class="blurb">Write your own beats. Save them to your library. Edit live while they loop.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section>
+    <h2>Built with respect for your time</h2>
+    <ul class="features">
+      <li><strong>No ads, no tracking.</strong><span>No analytics SDKs. No data leaves your device.</span></li>
+      <li><strong>Game Center, optional.</strong><span>Leaderboards and achievements if you want them. Fully playable without signing in.</span></li>
+      <li><strong>Three difficulty bands.</strong><span>Beginner / Intermediate / Hard scale BPM independent of authored tempo.</span></li>
+      <li><strong>Handicap dials, not lives.</strong><span>Slow the tempo, leave residual markers, mute rows. Every choice tunes the multiplier.</span></li>
+      <li><strong>Triplet grids for swing genres.</strong><span>Jazz and Blues use a 12-cell shuffle layout so swing eighth notes read true.</span></li>
+      <li><strong>Five drum kits.</strong><span>Acoustic, Electronic, 808, Jazz, Brush — each pack picks the kit that fits.</span></li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="support.html">Support</a> ·
+      <a href="mailto:apps5280@gmail.com">Contact</a>
+    </p>
+    <p>&copy; Trading Fours.</p>
+  </footer>
+
+</main>
+</body>
+</html>
